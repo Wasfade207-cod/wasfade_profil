@@ -1,0 +1,144 @@
+<DOCTYPE html>
+    <html lang="fr-FR">
+        <head>
+            <title>Profil_de_Wasfade_Tonoukoin</title>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, intial-scale = 1.0">
+            
+            <style>
+                
+                .pres{
+                    display: inline-block;
+                    text-align: center;
+                    /*margin-left: 150px;*/
+                    width: 700px;
+                    height: 103px;
+                    
+                    
+                }
+                @media (max-width: 768px){
+                    .container{
+                        flex-direction: column;
+                        text-align: center;
+                    }
+                }
+                .imag{
+                    width: 100px;
+                    height: 100px;
+                    border: 2px solid #d3ee3b;
+                    position : absolute;
+                    border-radius: 50%;
+                    justify-content: center;
+                    background-image: url("frv.jpg");
+                    background-repeat: no-repeat;
+                    background-position: center;
+                    
+                    
+                }
+                .des{
+                    width: 500px;
+                    
+                    position: relative;
+                    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                    font-size: 16px;
+                    margin-top: 0px;
+                    float: right;
+
+                }
+                header{
+                    text-align: center;
+                }
+                footer p a{
+                    text-decoration: none;
+                    color: black;
+                }
+                footer{
+                    border-radius: 50px;
+                    height: 20%;
+                    padding-top: 10px;
+                    text-align: center;
+                    color: white;
+                    background-color: rgb(57, 56, 56);
+                    
+                }
+                main{text-align: center;}
+                
+                section li{
+                    
+                    list-style-type: none;
+                    width: 150px;
+                    border-radius: 20px;
+                    background-color: black;
+                    color: white;
+                    margin-right: 14px;
+                }
+                li img{
+                    border-top-left-radius: 20px;
+                }
+                section ul{
+                    margin-left: 300px;
+                    display: flex;
+                    flex-direction: row;
+                    
+                }
+                
+                
+            </style>
+        </head>
+        <body>
+            <header>
+                <p id="pap">Hello World!</p>
+            </header>
+            <main>
+                <article class="pres">
+                    <div class="imag"></div>
+                    <div class="des">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Je suis <strong style="color: #CC0;" id="name">Wasfade Tonoukoin</strong>  étudiant en Génie Electrique et Informatique précisément option <strong style="color: #FF0000;">  Informatique et Télécoms</strong>. Je suis passionné d'Informatique et de tous ce qui concerne le backend.<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Entre autres je suis dévellopeur web et mobile, graphiste designer, expert en réseaux et télécommunications. </div>
+                </article>
+                <p style="text-align: center" id="dow">Domaines d'interventions : </p>
+                <section>
+                    <ul>
+                        <li>
+                            <img src="web.jpg">
+                            <span>Développement Web</span>
+                        </li>
+
+                        <li>
+                            <img src="maintenance.jpg">
+                            <span>Maintenance de système et parc Informatique</span>
+                        </li>
+                        
+
+                        <li>
+                            <img src="design.jpg">
+                            <span>Graphisme & Design</span>
+                        </li>
+                        <li>
+                            <img src="reseau.jpg">
+                            <span>Télécoms et Réseaux</span>
+                        </li>
+                        
+                    </ul>
+                </section>
+            </main>
+            <footer>
+                <div class="di">
+                    <p id="tel">Pour tous besoin de ces services : <button><a href="mailto:wasfadetonoukoin@gmail.com"> Nous écrire!</a></button></p>
+                    <p>&copy; Copyright 2025. Tous droits réservés</p>
+                </div>
+            </footer>
+            <script>
+                let p = document.getElementById("pap");
+                let dom = document.getElementById("dow");
+                dom.style.fontSize = "30px";
+                p.addEventListener('mouseover', map);
+                
+                function map(){
+                    
+                    alert("Ma présentation !\n Mes domaines d'interventions!");
+                };
+            </script>
+        </body>
+        
+        
+    </html>
+</DOCTYPE>
